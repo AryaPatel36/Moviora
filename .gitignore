@@ -6,12 +6,6 @@
 .pnp.js
 .yarn/install-state.gz
 
-# Ignore config files
-config.ts
-app/firebase/config.ts
-
-# Firebase config
-lib/firebase.js
 
 # testing
 /coverage
